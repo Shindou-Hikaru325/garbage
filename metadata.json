@@ -1,0 +1,7 @@
+{
+  "name": "Facial Fragment Mirror",
+  "description": "An interactive art piece that transforms the user into a collage of facial fragments and characters based on their movement.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
